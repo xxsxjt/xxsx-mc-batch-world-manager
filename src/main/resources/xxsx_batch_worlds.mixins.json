@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xxsx.batchworlds.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SelectWorldScreenMixin",
+    "WorldListEntryMixin",
+    "WorldSelectionListMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

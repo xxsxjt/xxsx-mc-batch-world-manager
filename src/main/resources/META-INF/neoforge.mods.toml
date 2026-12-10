@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[3,)"
+license="AGPL-3.0-only"
+
+[[mods]]
+modId="xxsx_batch_worlds"
+version="0.1.0"
+displayName="Batch World Manager (批量管理你的世界)"
+authors="xxsx"
+description='''Adds checkboxes, Ctrl+Click multi-select, Shift+Click range select, Ctrl+A select-all, batch rename (template/prefix-suffix/find-replace), and safe batch delete to the Singleplayer world list.'''
+
+[[mixins]]
+config="xxsx_batch_worlds.mixins.json"
+
+[[dependencies.xxsx_batch_worlds]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.124,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.xxsx_batch_worlds]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="CLIENT"
